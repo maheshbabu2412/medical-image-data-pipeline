@@ -1,0 +1,20 @@
+# Generated data, reports, and model artifacts (regenerated at runtime)
+data/
+reports/
+models/
+*.h5
+*.keras
+*.npy
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

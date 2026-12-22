@@ -1,0 +1,8 @@
+# Optional production path: TensorFlow/Keras CNN + OpenCV loader
+# (src/model_tf.py) and Kaggle dataset download (download_data.py).
+# Not needed for the core pipeline or the synthetic fixture demo.
+-r requirements.txt
+tensorflow>=2.13
+opencv-python>=4.8
+kaggle>=1.6
+kagglehub>=0.2
